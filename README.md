@@ -79,7 +79,13 @@ CCE-Emails-Text-Length-Analysis/
 - Reminder and non-reminder emails showed differences in their text-length characteristics.
 - K-Means clustering identified four groups of emails with different text-length and link-related patterns.
 - The relationship between email length and event participation was not sufficiently supported by the limited number of events analyzed.
+## Visualizations
 
+### Email Length Distribution
+![Email Length Distribution](fig1_length_histograms.png)
+
+### K-Means Clustering
+![K-Means Clustering](fig5_kmeans_clusters.png)
 ## How to Run
 
 1. Clone the repository:
