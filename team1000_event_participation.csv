@@ -1,0 +1,8 @@
+event_id,event,event_date,email_ids,registered,attended,attended_note,count_quality
+1,Eco-tour No.1,2022-10-15,22,34,33,"registration list: 34 people (27 confirmed, 6 declined); signed GIZ sheet: 33",exact
+2,Inter-university conference on carbon neutrality (Green Alliance),2023-10-20,171;172;173,,42,signed registration sheet,exact
+3,Eco Movie Day,2023-11-04,178;180;181;183,,181,signed sheets (12 pages; page totals written by organizers),exact
+4,EcoTEDx-3,2023-11-11,186;187;188;189;190,,61,"signed sheets; +19 more joined online via Zoom (80 total)",exact
+5,FATIMA CLUB Workshop: How to create an environmental project,2024-02-01,206;207;208;209;210,45,30,"45 unique registrations (Google Form); ~13 registrants signed + ~17 walk-ins",approx
+6,Makerspace & AUCA Green Fest,2024-10-26,285;288;289;290,,135,"~99 handwritten entries + ~36 online-form entries",approx
+7,Tree planting at Elm Grove (Karagach),2026-10-24,378;382,,105,4 signed pages ~26 rows each,approx
